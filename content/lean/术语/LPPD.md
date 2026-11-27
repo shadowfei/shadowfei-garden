@@ -1,6 +1,6 @@
 ---
-title: LPPD（Lean Product and Process Development）
-aliases: ["Lean Product and Process Development"]
+title: "LPPD（Lean Product and Process Development）"
+aliases: ["\"Lean Product and Process Development\""]
 tags: [方针管理, 价值流]
 description: "精益在产品开发的应用：开发的价值活动是产生知识不是画图"
 date: 2026-07-06

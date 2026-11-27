@@ -1,6 +1,6 @@
 ---
-title: RAG（Retrieval-Augmented Generation）
-aliases: ["Retrieval-Augmented Generation"]
+title: "RAG（Retrieval-Augmented Generation）"
+aliases: ["\"Retrieval-Augmented Generation\""]
 tags: [日常管理, 信息流]
 description: "给大模型挂载领域知识的外挂：检索-增强-生成三步"
 date: 2026-07-06
@@ -33,10 +33,12 @@ date: 2026-07-06
 
 **📖 出自**
 
-《ClaudeFable实地指南-发现你的未知》
+《ClaudeFable实地指南-发现你的未知》　《FDE实战指南-FDEInterviews》
 
 **📝 综述**
 
 《AI实战学习实录》
+
+> 🔒 本词条另有 1 篇课件（含客户现场实录与课件），为**费老师拆书会员**内容。
 
 > 出处：wiki-ingest 录音笔记批次2 2026-07-06（咨询现场第一手）

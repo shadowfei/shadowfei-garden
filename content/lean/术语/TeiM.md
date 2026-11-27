@@ -1,6 +1,6 @@
 ---
-title: TeiM（TeiM Model）
-aliases: ["TeiM Model"]
+title: "TeiM（TeiM Model）"
+aliases: ["\"TeiM Model\""]
 tags: [方针管理, 价值流]
 description: "达智汇提出的精益乘数字化融合方法论：工具层-整合层-模型层"
 date: 2026-07-06

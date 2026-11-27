@@ -1,6 +1,6 @@
 ---
-title: Obeya（Obeya / War Room）
-aliases: [作战室, 大部屋, War Room]
+title: "Obeya（Obeya / War Room）"
+aliases: ["作战室", "大部屋", "War Room"]
 tags: [方针管理, 信息流]
 description: "大部屋作战室：把项目的所有关键信息挂上墙，人站着开会做决策"
 date: 2026-06-19

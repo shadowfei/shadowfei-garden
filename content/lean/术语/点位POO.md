@@ -1,6 +1,6 @@
 ---
-title: 点位POO（Point of Occurrence (POO)）
-aliases: ["Point of Occurrence"]
+title: "点位POO（Point of Occurrence (POO)）"
+aliases: ["\"Point of Occurrence\""]
 tags: [日常管理, 流程流]
 description: "问题实际发生的那个精确位置，目标要设在点位上而不是总差距上"
 date: 2026-07-23
@@ -45,10 +45,6 @@ date: 2026-07-23
 ![[图表/重绘-图04-多层级差距分解-双语.png]]
 
 *图04 多层级差距分解 · Addressing a Multilevel Gap　—　《002-丰田参与方程式》书 p.122　·　中英双语重绘：费老师*
-
-![[图表/重绘-图06-两种差距-双语.png]]
-
-*图06 两种差距（自绘整合） · Caused Gap vs Created Gap (Ch10 整理)　—　《002-丰田参与方程式》书 p.190　·　中英双语重绘：费老师*
 
 **📎 配套表单**
 

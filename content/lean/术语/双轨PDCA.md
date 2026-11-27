@@ -1,6 +1,6 @@
 ---
-title: 双轨PDCA（Dual-Track PDCA）
-aliases: [流程改善与人才发展双轨, Dual-Track PDCA]
+title: "双轨PDCA（Dual-Track PDCA）"
+aliases: ["流程改善与人才发展双轨", "Dual-Track PDCA"]
 tags: [组织人才, 信息流]
 description: "把流程改善循环与人才发展循环并行设计，使每项改善同时产生业务结果和能够继续解决问题的人。"
 date: 2026-08-12

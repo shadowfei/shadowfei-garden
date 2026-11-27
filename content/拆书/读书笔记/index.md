@@ -92,6 +92,73 @@ date: 2026-08-24
 <span class="note-go">读全文 <i>→</i></span>
 </a>
 
+<a class="note-row" href="拆书/读书笔记/008-丰田套路实践指南">
+<span class="note-id">第008本</span>
+<span class="note-body">
+<strong class="note-title">每天20分钟，为什么你的工厂还是练不出改善能力？</strong>
+<span class="note-src">《丰田套路实践指南》· Mike Rother，《丰田套路》作者</span>
+<span class="note-copy">三角色、目标状态、每日实验和第二教练，拆到明天早班会就能用。</span>
+<span class="note-tags">改善套路 · 教练套路 · 科学思维</span>
+</span>
+<span class="note-go">读全文 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/读书笔记/009-价值流三书">
+<span class="note-id">第009本</span>
+<span class="note-body">
+<strong class="note-title">客户买的是 188 秒的活，你要 23.6 天才交得出来</strong>
+<span class="note-src">《学习观察》《混流价值流》《价值流4.0》· Rother & Shook、Duggan、Metternich 等</span>
+<span class="note-copy">祖师爷立规矩，一本管高品种怎么设计流，一本管信息该怎么流。</span>
+<span class="note-tags">价值流图 · 混流生产 · 信息流</span>
+</span>
+<span class="note-go">读全文 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/读书笔记/010-改善三书">
+<span class="note-id">第010本</span>
+<span class="note-body">
+<strong class="note-title">大野耐一让他出去开公司，Shingijutsu的 Kaizen 凭啥这么贵</strong>
+<span class="note-src">丰田内部改善教案、中尾千寻语录、吉野功四十年职业史</span>
+<span class="note-copy">中尾带一场活动只排三段、一天四次巡视、不许报百分比只追流动，还有 33 条禁令。</span>
+<span class="note-tags">改善 · 快速改善 · 自主研</span>
+</span>
+<span class="note-go">读全文 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/读书笔记/011-TWI四书">
+<span class="note-id">第011本</span>
+<span class="note-body">
+<strong class="note-title">丰田生产方式的地基 TWI，太多工厂从来没铺过</strong>
+<span class="note-src">TWI 三书 · Dinero、Graupp & Wrona 等，接第 7 本</span>
+<span class="note-copy">十小时课只是冰山一角：讲师怎么带、试点怎么选、内训师怎么焊进组织。</span>
+<span class="note-tags">TWI · 工作指导 · 内训师</span>
+</span>
+<span class="note-go">读全文 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/读书笔记/012-精益财务四书">
+<span class="note-id">第012本</span>
+<span class="note-body">
+<strong class="note-title">精益改善到底有没有赚到钱？老板该怎么算这笔账</strong>
+<span class="note-src">《稻草堆综合征》《真实数字》《精益CFO》《精益企业会计》</span>
+<span class="note-copy">保留约束理论作决策对照，用精益会计把运营、产能、利润和现金接成一张可复核的账。</span>
+<span class="note-tags">精益财务 · 价值流损益表 · 约束理论</span>
+</span>
+<span class="note-go">读全文 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/读书笔记/013-增强精益">
+<span class="note-id">第013本</span>
+<span class="note-body">
+<strong class="note-title">上了系统，车间反而更累？问题可能出在谁在建系统</strong>
+<span class="note-src">《增强精益》· Natan Linder 与 Trond Arne Undheim · 第二季第一本</span>
+<span class="note-copy">数字化越做越累，往往是因为系统总由别人替现场搭好；八条原则里只有一条要紧：人优先，自动化其次。</span>
+<span class="note-tags">增强精益 · 无代码 · 温室胜于灯塔</span>
+</span>
+<span class="note-go">读全文 <i>→</i></span>
+</a>
+
+
 </div>
 
 ---
@@ -101,7 +168,7 @@ date: 2026-08-24
 - **想拿工具**：直接跳到每篇的「拆薄：搬进车间」和「本月就能动手」两节，表单清单和动作顺序都在那儿。
 - **想看图**：全部中英双语重绘的模型图收在 [[图表/index|图解精益]]，按书分组。
 - **想查词**：正文里的术语链到 [[lean/术语/index|精益术语库]]，可以顺着概念继续追。
-- **想看案例**：书里的案例另开一辑收在 [[拆书/案例集/index|拆书案例集]]（彩蛋篇），42 个案例照原书摘录、页码可核。
+- **想看案例**：书里的案例另开一辑收在 [[拆书/案例集/index|拆书案例集]]（彩蛋篇），102 个案例照原书摘录、页码可核。
 - **想看资产全貌**：每本书拆出来的模型图、表单、案例、术语数量，在 [[拆书/index|拆书台账]] 上。
 
 > 拆书的顺序不是随机的——先拆能立刻用上的，再拆需要功底的。

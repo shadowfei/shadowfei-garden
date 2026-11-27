@@ -1,6 +1,6 @@
 ---
-title: PDCA循环（Plan-Do-Check-Act Cycle）
-aliases: ["Plan-Do-Check-Act Cycle"]
+title: "PDCA循环（Plan-Do-Check-Act Cycle）"
+aliases: ["\"Plan-Do-Check-Act Cycle\""]
 tags: [日常管理, 流程流]
 description: "计划-执行-检查-处置的改进循环，多数组织只做了 PD 没做 CA"
 date: 2026-06-19
@@ -38,7 +38,7 @@ date: 2026-06-19
 
 **📖 出自**
 
-《using-hoshin-kanri-to-improve-the-value-stream》　《丰田参与方程式》　《丰田持续改善之道-战略与运营卓越的连接》　《方针管理新书MarkReich双文》
+《2026年11月精益全球峰会语音笔记组》　《2026年11月精益改善大赛语音笔记组》　《Sales-Process-Excellence》　《using-hoshin-kanri-to-improve-the-value-stream》　《丰田参与方程式》　《丰田持续改善之道-战略与运营卓越的连接》　等 7 篇
 
 **📝 综述**
 
@@ -58,12 +58,16 @@ date: 2026-06-19
 
 *图03 8步TBP对应PDCA · A3 Problem-Solving Process　—　《002-丰田参与方程式》书 p.86　·　中英双语重绘：费老师*
 
+![[图表/重绘-图09-方针管理过程导向对照-双语.png]]
+
+*图09 方针管理：过程导向 vs 结果导向 · Process-Oriented Hoshin vs Results-Oriented Strategy　—　《010-改善三书》C 书 p.152-156　·　中英双语重绘：费老师*
+
 **📎 配套表单**
 
 本词条关联 **FORM-009、FORM-010、FORM-012、FORM-013**，收录于 [[工具/index|精益表单库]]。
 
 > 表单为费老师依据经典重制的中文可填写版本，**会员可下载**。
 
-> 🔒 本词条另有 3 篇课件、4 篇案例（含客户现场实录与课件），为**费老师拆书会员**内容。
+> 🔒 本词条另有 6 篇课件、11 篇案例（含客户现场实录与课件），为**费老师拆书会员**内容。
 
 > 出处：Lean Lexicon, 4th Edition（LEI）· 中文释义由费老师重写

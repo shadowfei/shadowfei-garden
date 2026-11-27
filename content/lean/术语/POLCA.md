@@ -1,6 +1,6 @@
 ---
-title: POLCA（Paired-cell Overlapping Loops of Cards with Authorization）
-aliases: ["Paired-cell Overlapping Loops of Cards with Authorization"]
+title: "POLCA（Paired-cell Overlapping Loops of Cards with Authorization）"
+aliases: ["\"Paired-cell Overlapping Loops of Cards with Authorization\""]
 tags: [日常管理, 价值流]
 description: "成对重叠卡回路：作业车间专用拉动系统，卡挂在物料上不绑定零件号"
 date: 2026-08-03

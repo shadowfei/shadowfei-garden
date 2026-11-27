@@ -1,6 +1,6 @@
 ---
 title: 拆书案例集
-description: "每本拆书的彩蛋篇——正篇讲方法，彩蛋摘案例。42 个案例全部照原书摘录，背景/做法/数据/启示四段齐，页码可核"
+description: "每本拆书的彩蛋篇——正篇讲方法，彩蛋摘案例。102 个案例全部照原书摘录，背景/做法/数据/启示四段齐，页码可核"
 date: 2026-08-25
 ---
 
@@ -9,7 +9,7 @@ date: 2026-08-25
 <div><p class="eyebrow">CASE FILES · 彩蛋篇</p>
 <h1>拆书案例集</h1>
 <p class="lead">正篇讲方法，彩蛋摘案例。每本书挑出正篇没细讲的那几个，按<b>背景 / 做法 / 数据成果 / 启示</b>四段摊开，数字和页码全部照原书，不补写人物、不演绎情节——你可以拿着页码回原书核。</p></div>
-<div class="hero-count"><div><b>42</b><span>个案例</span></div></div>
+<div class="hero-count"><div><b>102</b><span>个案例</span></div></div>
 </header>
 </div>
 
@@ -88,6 +88,72 @@ date: 2026-08-25
 <span class="note-src">《创建有效管理体系》· 4 个案例 · 医疗与制造各半</span>
 <span class="note-copy">12 步和 500 英尺把情绪变成事实、五轮实验才找到真障碍、急诊从 172.75 分钟做到 141 分钟、培训从 160 小时缩到 60 小时以内。</span>
 <span class="note-tags">TWI · 改善套路 · 管理体系</span>
+</span>
+<span class="note-go">看案例 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/案例集/008-丰田套路实践指南">
+<span class="note-id">第008本</span>
+<span class="note-body">
+<strong class="note-title">Kata 不是五问卡：四个案例看懂「小步实验」怎么发生</strong>
+<span class="note-src">《丰田套路实践指南》· 4 个案例</span>
+<span class="note-copy">一个仓库、一处焊接工序、一份销售合同和一个减重教学例。</span>
+<span class="note-tags">改善套路 · 教练套路</span>
+</span>
+<span class="note-go">看案例 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/案例集/009-价值流三书">
+<span class="note-id">第009本</span>
+<span class="note-body">
+<strong class="note-title">十四个案例：从产品族重划到「只有 4% 在生产」</strong>
+<span class="note-src">《价值流三书》· 14 个案例</span>
+<span class="note-copy">产品族怎么重划、间隔怎么倒推、共享资源三种连法、只有 4% 花在生产上的液压泵厂。</span>
+<span class="note-tags">价值流图 · 混流生产</span>
+</span>
+<span class="note-go">看案例 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/案例集/010-改善三书">
+<span class="note-id">第010本</span>
+<span class="note-body">
+<strong class="note-title">十个案例：从一百多辆返工车，到换模时间的二十年</strong>
+<span class="note-src">《改善三书》· 10 个案例</span>
+<span class="note-copy">NUMMI 把旷工率从 20% 打到 2%、一次被授权的失败、换模时间二十年的三级跳。</span>
+<span class="note-tags">改善 · 丰田</span>
+</span>
+<span class="note-go">看案例 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/案例集/011-TWI四书">
+<span class="note-id">第011本</span>
+<span class="note-body">
+<strong class="note-title">十二个案例：写了一千多份 JBS 的厂，为什么反而可能被砍</strong>
+<span class="note-src">《TWI四书》· 12 个案例</span>
+<span class="note-copy">被出售的工厂先上 JR、北印度服装厂 1.5 天对 3 个月。</span>
+<span class="note-tags">TWI · 工作指导</span>
+</span>
+<span class="note-go">看案例 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/案例集/012-精益财务四书">
+<span class="note-id">第012本</span>
+<span class="note-body">
+<strong class="note-title">十一个案例：改善省下的产能，为什么在损益表上看不见</strong>
+<span class="note-src">《精益财务四书》· 11 个案例</span>
+<span class="note-copy">价值流损益表怎么出、库存下降为什么先让利润变难看、特殊订单接不接。</span>
+<span class="note-tags">精益财务 · 价值流成本法</span>
+</span>
+<span class="note-go">看案例 <i>→</i></span>
+</a>
+
+<a class="note-row" href="拆书/案例集/013-增强精益">
+<span class="note-id">第013本</span>
+<span class="note-body">
+<strong class="note-title">九个案例：从五百美元的测温站，到四千本纸质日志</strong>
+<span class="note-src">《增强精益》· 9 个案例 · 机床、医疗器械、制药、工程机械</span>
+<span class="note-copy">电主轴线四周见效、交付周期缩短三成、墨西哥拍照德州回话，以及唯一的反面案例：灯塔光环挡不住质量问题。</span>
+<span class="note-tags">数字化 · 无代码</span>
 </span>
 <span class="note-go">看案例 <i>→</i></span>
 </a>

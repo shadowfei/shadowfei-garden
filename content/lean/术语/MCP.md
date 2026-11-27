@@ -1,6 +1,6 @@
 ---
-title: MCP（Model Context Protocol）
-aliases: ["Model Context Protocol"]
+title: "MCP（Model Context Protocol）"
+aliases: ["\"Model Context Protocol\""]
 tags: [日常管理, 信息流]
 description: "连接大模型与外部工具的开放协议，是铁轨不是火车"
 date: 2026-07-06
@@ -32,5 +32,7 @@ date: 2026-07-06
 **📝 综述**
 
 《AI实战学习实录》
+
+> 🔒 本词条另有 1 篇课件（含客户现场实录与课件），为**费老师拆书会员**内容。
 
 > 出处：wiki-ingest 录音笔记批次2 2026-07-06（咨询现场第一手）
