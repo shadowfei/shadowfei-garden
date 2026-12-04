@@ -1,12 +1,12 @@
 ---
 title: 精益数字化术语库
-description: "520 条中文精益与数字化术语，每条写清什么时候用 / 怎么落 / 常见坑"
-date: 2026-11-27
+description: "586 条中文精益与数字化术语，每条写清什么时候用 / 怎么落 / 常见坑"
+date: 2026-12-04
 ---
 
 # 术语库
 
-**520 条**中文术语。每条都写清三件事：**什么时候用 / 怎么落 / 常见坑**——「常见坑」那段是词典里抄不到的，也是最值得先看的。
+**586 条**中文术语。每条都写清三件事：**什么时候用 / 怎么落 / 常见坑**——「常见坑」那段是词典里抄不到的，也是最值得先看的。
 
 中文名没有天然顺序，所以按**英文名首字母**分组排列；想按方法论找，走 [[方法/index|三柱四流]]。
 
@@ -26,6 +26,7 @@ date: 2026-11-27
 <a href="智能体与工作器"><b>智能体与工作器</b><span>Agent vs Worker</span></a>
 <a href="综合生产计划"><b>综合生产计划</b><span>Aggregate Production Planning</span></a>
 <a href="AI智能体"><b>AI智能体</b><span>AI Agent</span></a>
+<a href="宽放"><b>宽放</b><span>Allowances</span></a>
 <a href="安灯"><b>安灯</b><span>Andon</span></a>
 <a href="方法展开结果评分"><b>方法展开结果评分</b><span>Approach–Deployment–Results Scoring</span></a>
 <a href="晨会"><b>晨会</b><span>Asaichi</span></a>
@@ -35,6 +36,10 @@ date: 2026-11-27
 <a href="自动停线"><b>自动停线</b><span>Automatic Line Stop</span></a>
 <a href="可用产能"><b>可用产能</b><span>Available Capacity</span></a>
 <a href="ATP可承诺逻辑"><b>ATP可承诺逻辑</b><span>Available to Promise</span></a>
+<a href="平衡计分卡"><b>平衡计分卡</b><span>Balanced Scorecard</span></a>
+<a href="基本可靠性"><b>基本可靠性</b><span>Basic Reliability</span></a>
+<a href="批量制定箱"><b>批量制定箱</b><span>Batch Building Box</span></a>
+<a href="批量看板箱"><b>批量看板箱</b><span>Batch Kanban Box</span></a>
 <a href="批量与排队"><b>批量与排队</b><span>Batch-and-Queue</span></a>
 <a href="行为锚定评分量表"><b>行为锚定评分量表</b><span>Behaviorally Anchored Rating Scale</span></a>
 <a href="双向蒸馏"><b>双向蒸馏</b><span>Bidirectional Knowledge Distillation</span></a>
@@ -42,6 +47,7 @@ date: 2026-11-27
 <a href="双向供应商评分"><b>双向供应商评分</b><span>Bilateral Supplier Scorecard</span></a>
 <a href="爆炸半径"><b>爆炸半径</b><span>Blast Radius</span></a>
 <a href="蓝色复杂性"><b>蓝色复杂性</b><span>Blue Opportunities / Blue Complexity</span></a>
+<a href="线边物料设计"><b>线边物料设计</b><span>Border of Line Design</span></a>
 <a href="瓶颈"><b>瓶颈</b><span>Bottleneck</span></a>
 <a href="瓶颈管理"><b>瓶颈管理</b><span>Bottleneck Management</span></a>
 <a href="边界跨越者"><b>边界跨越者</b><span>Boundary Spanner</span></a>
@@ -57,6 +63,7 @@ date: 2026-11-27
 <a href="牛鞭效应"><b>牛鞭效应</b><span>Bullwhip Effect</span></a>
 <a href="业务本体"><b>业务本体</b><span>Business Ontology</span></a>
 <a href="业财一体化"><b>业财一体化</b><span>Business-Finance Integration</span></a>
+<a href="买方驱动供应链"><b>买方驱动供应链</b><span>Buyer-Driven Supply Chain</span></a>
 <a href="采购中心"><b>采购中心</b><span>Buying Center</span></a>
 <a href="CAP-Do"><b>CAP-Do</b><span>CAP-Do</span></a>
 <a href="能力决定行为"><b>能力决定行为</b><span>Capability Determines Behavior</span></a>
@@ -64,8 +71,10 @@ date: 2026-11-27
 <a href="产能释放"><b>产能释放</b><span>Capacity Creation</span></a>
 <a href="产能规划"><b>产能规划</b><span>Capacity Planning</span></a>
 <a href="资本线性化"><b>资本线性化</b><span>Capital Linearity</span></a>
+<a href="卡特10C供应商评估"><b>卡特10C供应商评估</b><span>Carter 10C's Supplier Evaluation</span></a>
 <a href="层叠式JBS"><b>层叠式JBS</b><span>Cascading JBS</span></a>
 <a href="现金流"><b>现金流</b><span>Cash Flow</span></a>
+<a href="现金循环周期"><b>现金循环周期</b><span>Cash-to-Cash Cycle Time</span></a>
 <a href="Catchball"><b>Catchball</b><span>Catchball</span></a>
 <a href="单元生产"><b>单元生产</b><span>Cellular Manufacturing</span></a>
 <a href="客户链"><b>客户链</b><span>Chain of Customers</span></a>
@@ -90,6 +99,7 @@ date: 2026-11-27
 <a href="贡献毛益"><b>贡献毛益</b><span>Contribution Margin</span></a>
 <a href="管控变量"><b>管控变量</b><span>Control Variables</span></a>
 <a href="销售卓越八项核心实践"><b>销售卓越八项核心实践</b><span>Core Practices for Sales Excellence</span></a>
+<a href="成本规避"><b>成本规避</b><span>Cost Avoidance</span></a>
 <a href="成本-频率分类法"><b>成本-频率分类法</b><span>Cost-Frequency Classification</span></a>
 <a href="主动创造的差距"><b>主动创造的差距</b><span>Created Gap</span></a>
 <a href="销售卓越准则"><b>销售卓越准则</b><span>Criteria for Sales Excellence</span></a>
@@ -99,6 +109,7 @@ date: 2026-11-27
 <a href="现状图"><b>现状图</b><span>Current-State Map</span></a>
 <a href="客户内部采购流程"><b>客户内部采购流程</b><span>Customer Internal Buying Process</span></a>
 <a href="客户终身价值"><b>客户终身价值</b><span>Customer Lifetime Value</span></a>
+<a href="客户订单分离点"><b>客户订单分离点</b><span>Customer Order Decoupling Point</span></a>
 <a href="客户订单提前期"><b>客户订单提前期</b><span>Customer Order Lead Time</span></a>
 <a href="客户关系管理"><b>客户关系管理</b><span>Customer Relationship Management</span></a>
 <a href="客户价值图"><b>客户价值图</b><span>Customer Value Map</span></a>
@@ -118,6 +129,7 @@ date: 2026-11-27
 <a href="完成定义"><b>完成定义</b><span>Definition of Done</span></a>
 <a href="准时足量交付"><b>准时足量交付</b><span>Delivery In Full, On Time (DIFOT)</span></a>
 <a href="需求放大"><b>需求放大</b><span>Demand Amplification</span></a>
+<a href="三类降本"><b>三类降本</b><span>Design, Non-Design and Process Cost Savings</span></a>
 <a href="嵌入设计"><b>嵌入设计</b><span>Design-In</span></a>
 <a href="数字员工"><b>数字员工</b><span>Digital Employee</span></a>
 <a href="数字改善"><b>数字改善</b><span>Digital Kaizen</span></a>
@@ -127,6 +139,7 @@ date: 2026-11-27
 <a href="数字化率"><b>数字化率</b><span>Digitization Rate</span></a>
 <a href="纪律与担当"><b>纪律与担当</b><span>Discipline 'n' Accountability</span></a>
 <a href="停机时间"><b>停机时间</b><span>Downtime</span></a>
+<a href="DOWNTIME八大浪费"><b>DOWNTIME八大浪费</b><span>DOWNTIME (Eight Wastes)</span></a>
 <a href="驱动制"><b>驱动制</b><span>Driven Mode</span></a>
 <a href="鼓缓冲绳"><b>鼓缓冲绳</b><span>Drum-Buffer-Rope (DBR)</span></a>
 <a href="双轨PDCA"><b>双轨PDCA</b><span>Dual-Track PDCA</span></a>
@@ -140,11 +153,16 @@ date: 2026-11-27
 <a href="效率"><b>效率</b><span>Efficiency</span></a>
 <a href="有效前沿"><b>有效前沿</b><span>Efficient Frontier</span></a>
 <a href="经济型与响应型供应链"><b>经济型与响应型供应链</b><span>Efficient vs Responsive Supply Chain</span></a>
+<a href="EFQM卓越模型"><b>EFQM卓越模型</b><span>EFQM Excellence Model</span></a>
 <a href="电子批记录"><b>电子批记录</b><span>Electronic Batch Record (EBR)</span></a>
+<a href="紧急看板"><b>紧急看板</b><span>Emergency Kanban</span></a>
 <a href="授权"><b>授权</b><span>Empowerment</span></a>
 <a href="交付简报"><b>交付简报</b><span>Engagement Brief</span></a>
 <a href="交付三角"><b>交付三角</b><span>Engagement Triangle</span></a>
+<a href="工程深度"><b>工程深度</b><span>Engineering Depth</span></a>
 <a href="每种产品每个间隔"><b>每种产品每个间隔</b><span>EPEI (Every Part Every Interval)</span></a>
+<a href="自然团队"><b>自然团队</b><span>Equipa Natural</span></a>
+<a href="人因工程"><b>人因工程</b><span>Ergonomics</span></a>
 <a href="评测切片"><b>评测切片</b><span>Evaluation Slice</span></a>
 <a href="每种产品每间隔"><b>每种产品每间隔</b><span>Every Product Every Interval (EPEx)</span></a>
 <a href="三E管理"><b>三E管理</b><span>Everyone-Everyday-Everything</span></a>
@@ -173,7 +191,9 @@ date: 2026-11-27
 <a href="供应商集成五步法"><b>供应商集成五步法</b><span>Five-Step Supplier Management Process</span></a>
 <a href="固定位置停线系统"><b>固定位置停线系统</b><span>Fixed-Position Stop System</span></a>
 <a href="固定顺序可变批量"><b>固定顺序可变批量</b><span>Fixed-Sequence Variable-Volume (FSVV)</span></a>
+<a href="流动容器"><b>流动容器</b><span>Flow Container</span></a>
 <a href="流水生产"><b>流水生产</b><span>Flow Production</span></a>
+<a href="流动仓库"><b>流动仓库</b><span>Flow Warehouse</span></a>
 <a href="需求预测颗粒度"><b>需求预测颗粒度</b><span>Forecast Granularity</span></a>
 <a href="前沿部署工程师"><b>前沿部署工程师</b><span>Forward Deployed Engineer</span></a>
 <a href="创始人姿态"><b>创始人姿态</b><span>Founder's Posture</span></a>
@@ -202,6 +222,7 @@ date: 2026-11-27
 <a href="均衡生产"><b>均衡生产</b><span>Heijunka</span></a>
 <a href="均衡生产箱"><b>均衡生产箱</b><span>Heijunka Box</span></a>
 <a href="分层计划"><b>分层计划</b><span>Hierarchical Planning</span></a>
+<a href="供应链KPI金字塔"><b>供应链KPI金字塔</b><span>Hierarchy of Supply Chain Metrics</span></a>
 <a href="高混合节奏轮"><b>高混合节奏轮</b><span>High-Mix Rhythm Wheel</span></a>
 <a href="方针管理"><b>方针管理</b><span>Hoshin Kanri</span></a>
 <a href="人性化组织运营原则"><b>人性化组织运营原则</b><span>Humanizing Organization Operations Principles (HOOPs)</span></a>
@@ -223,6 +244,7 @@ date: 2026-11-27
 <a href="流动岛"><b>流动岛</b><span>Islands of Flow</span></a>
 <a href="ITBP"><b>ITBP</b><span>IT Business Partner</span></a>
 <a href="IT与OT融合"><b>IT与OT融合</b><span>IT/OT Convergence</span></a>
+<a href="SDCA窗口"><b>SDCA窗口</b><span>Janela SDCA</span></a>
 <a href="自働化"><b>自働化</b><span>Jidoka</span></a>
 <a href="自主研"><b>自主研</b><span>Jishuken</span></a>
 <a href="工作分解表"><b>工作分解表</b><span>Job Breakdown Sheet</span></a>
@@ -230,13 +252,16 @@ date: 2026-11-27
 <a href="工作方法"><b>工作方法</b><span>Job Methods</span></a>
 <a href="工作关系"><b>工作关系</b><span>Job Relations</span></a>
 <a href="工作安全"><b>工作安全</b><span>Job Safety (JS)</span></a>
+<a href="顺引"><b>顺引</b><span>Just In Sequence</span></a>
 <a href="准时化"><b>准时化</b><span>Just-In-Time (JIT)</span></a>
 <a href="改善"><b>改善</b><span>Kaizen</span></a>
+<a href="改善变革管理"><b>改善变革管理</b><span>Kaizen Change Management</span></a>
 <a href="改善连续体"><b>改善连续体</b><span>Kaizen Continuum</span></a>
 <a href="改善文化"><b>改善文化</b><span>Kaizen Culture</span></a>
 <a href="改善发表"><b>改善发表</b><span>Kaizen Presentation</span></a>
 <a href="看板"><b>看板</b><span>Kanban</span></a>
 <a href="看板卡数计算"><b>看板卡数计算</b><span>Kanban Card Calculation</span></a>
+<a href="看板推进八步骤法"><b>看板推进八步骤法</b><span>Kanban Implementation in Eight Steps</span></a>
 <a href="狩野模型"><b>狩野模型</b><span>Kano Model</span></a>
 <a href="管理能力项目"><b>管理能力项目</b><span>Kanri Noryoku Program (Kan-Pro)</span></a>
 <a href="卡拉库里"><b>卡拉库里</b><span>Karakuri</span></a>
@@ -252,20 +277,28 @@ date: 2026-11-27
 <a href="前置时间"><b>前置时间</b><span>Lead Time</span></a>
 <a href="领导者标准作业"><b>领导者标准作业</b><span>Leader Standard Work (LSW)</span></a>
 <a href="领先指标与滞后指标"><b>领先指标与滞后指标</b><span>Leading vs Lagging Indicators</span></a>
+<a href="精敏供应链"><b>精敏供应链</b><span>Leagility</span></a>
 <a href="精益会计"><b>精益会计</b><span>Lean Accounting</span></a>
+<a href="精益绿色"><b>精益绿色</b><span>Lean and Green</span></a>
 <a href="精益FDE"><b>精益FDE</b><span>Lean FDE</span></a>
 <a href="精益领导力"><b>精益领导力</b><span>Lean Leadership</span></a>
 <a href="精益管理系统评估"><b>精益管理系统评估</b><span>Lean Management System Assessment</span></a>
+<a href="精益绩效分析"><b>精益绩效分析</b><span>Lean Performance Analysis</span></a>
 <a href="LEAN计划附加组件"><b>LEAN计划附加组件</b><span>LEAN Planning Add-ons</span></a>
 <a href="LPPD"><b>LPPD</b><span>Lean Product and Process Development</span></a>
 <a href="精益生产"><b>精益生产</b><span>Lean Production</span></a>
 <a href="精益思想"><b>精益思想</b><span>Lean Thinking</span></a>
 <a href="精益AI融合成熟度"><b>精益AI融合成熟度</b><span>Lean-AI Maturity</span></a>
 <a href="均衡销售"><b>均衡销售</b><span>Level Selling</span></a>
+<a href="平准化物流"><b>平准化物流</b><span>Levelled Logistics</span></a>
 <a href="灯塔工厂"><b>灯塔工厂</b><span>Lighthouse Factory</span></a>
+<a href="生产线平衡"><b>生产线平衡</b><span>Line Balancing</span></a>
 <a href="清线"><b>清线</b><span>Line Clearance</span></a>
+<a href="生产线定序器"><b>生产线定序器</b><span>Line Sequencer</span></a>
 <a href="Little定律"><b>Little定律</b><span>Little's Law</span></a>
 <a href="逻辑逃逸"><b>逻辑逃逸</b><span>Logic Escape</span></a>
+<a href="精益物流箱"><b>精益物流箱</b><span>Logistics Box</span></a>
+<a href="低成本自动化"><b>低成本自动化</b><span>Low Cost Automation, LCA</span></a>
 <a href="低代码"><b>低代码</b><span>Low-Code / No-Code</span></a>
 </div>
 
@@ -279,6 +312,7 @@ date: 2026-11-27
 <a href="事实管理"><b>事实管理</b><span>Management by Fact</span></a>
 <a href="管理驾驶舱"><b>管理驾驶舱</b><span>Management Cockpit</span></a>
 <a href="管理系统"><b>管理系统</b><span>Management System</span></a>
+<a href="生产执行系统"><b>生产执行系统</b><span>Manufacturing Execution System</span></a>
 <a href="库存边际周转率"><b>库存边际周转率</b><span>Marginal Inventory Turnover Rate</span></a>
 <a href="市场感知质量"><b>市场感知质量</b><span>Market Perceived Quality</span></a>
 <a href="大批量生产"><b>大批量生产</b><span>Mass Production</span></a>
@@ -287,7 +321,9 @@ date: 2026-11-27
 <a href="物料员"><b>物料员</b><span>Material Handler</span></a>
 <a href="MRP物料需求计划"><b>MRP物料需求计划</b><span>Material Requirements Planning</span></a>
 <a href="导师指导"><b>导师指导</b><span>Mentoring</span></a>
+<a href="循环取货"><b>循环取货</b><span>Milk Run</span></a>
 <a href="混流逻辑图"><b>混流逻辑图</b><span>Mix Logic Chart</span></a>
+<a href="混线生产"><b>混线生产</b><span>Mixed-model Production</span></a>
 <a href="混合拉动"><b>混合拉动</b><span>Mixed-Pull System</span></a>
 <a href="未然防止"><b>未然防止</b><span>Mizenboushi</span></a>
 <a href="MCP"><b>MCP</b><span>Model Context Protocol</span></a>
@@ -312,6 +348,7 @@ date: 2026-11-27
 <a href="操作定义"><b>操作定义</b><span>Operational Definition</span></a>
 <a href="操作员平衡图"><b>操作员平衡图</b><span>Operator Balance Chart</span></a>
 <a href="机会成本"><b>机会成本</b><span>Opportunity Cost</span></a>
+<a href="最佳库存水平"><b>最佳库存水平</b><span>Optimal Inventory Level, OIL</span></a>
 <a href="订单前置期"><b>订单前置期</b><span>Order Lead Time</span></a>
 <a href="组织熵增"><b>组织熵增</b><span>Organizational Entropy</span></a>
 <a href="结果偏差"><b>结果偏差</b><span>Outcome Bias</span></a>
@@ -321,6 +358,7 @@ date: 2026-11-27
 <a href="定拍工序"><b>定拍工序</b><span>Pacemaker Process</span></a>
 <a href="定拍点"><b>定拍点</b><span>Pacemaker Process</span></a>
 <a href="POLCA"><b>POLCA</b><span>Paired-cell Overlapping Loops of Cards with Authorization</span></a>
+<a href="帕累托分析"><b>帕累托分析</b><span>Pareto Analysis</span></a>
 <a href="完美订单履行"><b>完美订单履行</b><span>Perfect Order Fulfillment</span></a>
 <a href="按计划绩效"><b>按计划绩效</b><span>Performance to Plan (PTP)</span></a>
 <a href="权限感知检索"><b>权限感知检索</b><span>Permission-aware Retrieval</span></a>
@@ -353,12 +391,17 @@ date: 2026-11-27
 <a href="产品族"><b>产品族</b><span>Product Family</span></a>
 <a href="产品轮"><b>产品轮</b><span>Product Wheel</span></a>
 <a href="生产控制"><b>生产控制</b><span>Production Control</span></a>
+<a href="生产看板"><b>生产看板</b><span>Production Kanban</span></a>
 <a href="生产稳定化"><b>生产稳定化</b><span>Production Line Stabilization</span></a>
 <a href="生产准备流程"><b>生产准备流程</b><span>Production Preparation Process (3P)</span></a>
 <a href="生产透明化"><b>生产透明化</b><span>Production Transparency</span></a>
+<a href="生产物流合同"><b>生产物流合同</b><span>Production-Logistics Contract</span></a>
+<a href="P链"><b>P链</b><span>Progress Lane</span></a>
+<a href="渐进捆扎系统"><b>渐进捆扎系统</b><span>Progressive Bundle System</span></a>
 <a href="项目型销售"><b>项目型销售</b><span>Project Selling</span></a>
 <a href="项目型销售推进流程"><b>项目型销售推进流程</b><span>Project Selling Advancement Process</span></a>
 <a href="心理安全感"><b>心理安全感</b><span>Psychological Safety</span></a>
+<a href="拉式物流环"><b>拉式物流环</b><span>Pull Logistics Loop</span></a>
 <a href="拉动生产"><b>拉动生产</b><span>Pull Production</span></a>
 <a href="推式生产"><b>推式生产</b><span>Push Production</span></a>
 <a href="推拉结合点"><b>推拉结合点</b><span>Push-Pull Boundary</span></a>
@@ -368,8 +411,11 @@ date: 2026-11-27
 <a href="质量功能展开"><b>质量功能展开</b><span>Quality Function Deployment (QFD)</span></a>
 <a href="质量管理板"><b>质量管理板</b><span>Quality Management Board</span></a>
 <a href="排队时间"><b>排队时间</b><span>Queue Time</span></a>
+<a href="快速响应制造"><b>快速响应制造</b><span>Quick Response Manufacturing</span></a>
+<a href="射频识别"><b>射频识别</b><span>Radio Frequency Identification</span></a>
 <a href="实时放行"><b>实时放行</b><span>Real-time Release</span></a>
 <a href="红流"><b>红流</b><span>Red Stream</span></a>
+<a href="红牌作战"><b>红牌作战</b><span>Red Tag</span></a>
 <a href="样板工程"><b>样板工程</b><span>Reference Project</span></a>
 <a href="关系与连接"><b>关系与连接</b><span>Relationship and Connection</span></a>
 <a href="相关成本"><b>相关成本</b><span>Relevant Cost</span></a>
@@ -379,6 +425,7 @@ date: 2026-11-27
 <a href="重复柔性供应"><b>重复柔性供应</b><span>Repetitive Flexible Supply (Lean/RfS)</span></a>
 <a href="补货触发报告"><b>补货触发报告</b><span>Replenishment Trigger Report</span></a>
 <a href="驻厂工程师"><b>驻厂工程师</b><span>Resident Engineer</span></a>
+<a href="敏捷精益供应链矩阵"><b>敏捷精益供应链矩阵</b><span>Resilient, Agile and Lean SCM Matrix</span></a>
 <a href="响应陷阱"><b>响应陷阱</b><span>Response Trap</span></a>
 <a href="RAG"><b>RAG</b><span>Retrieval-Augmented Generation</span></a>
 <a href="资产管理回报率"><b>资产管理回报率</b><span>Return on Assets Managed</span></a>
@@ -420,6 +467,7 @@ date: 2026-11-27
 <a href="导师"><b>导师</b><span>Sensei</span></a>
 <a href="仆人式领导"><b>仆人式领导</b><span>Servant Leadership</span></a>
 <a href="三段式领导力"><b>三段式领导力</b><span>Set Direction / Provide Support / Develop Yourself</span></a>
+<a href="台套式供应"><b>台套式供应</b><span>Set Parts Supply</span></a>
 <a href="换型时间"><b>换型时间</b><span>Setup Time</span></a>
 <a href="七大浪费"><b>七大浪费</b><span>Seven Wastes</span></a>
 <a href="影子AI"><b>影子AI</b><span>Shadow AI</span></a>
@@ -427,6 +475,7 @@ date: 2026-11-27
 <a href="影子模式"><b>影子模式</b><span>Shadow Mode</span></a>
 <a href="共享资源"><b>共享资源</b><span>Shared Resources</span></a>
 <a href="素养"><b>素养</b><span>Shitsuke</span></a>
+<a href="少人化"><b>少人化</b><span>Shojinka</span></a>
 <a href="六西格玛"><b>六西格玛</b><span>Six Sigma</span></a>
 <a href="改善六步法"><b>改善六步法</b><span>Six Steps of Kaizen</span></a>
 <a href="设备六大损失"><b>设备六大损失</b><span>Six Types of Equipment Losses</span></a>
@@ -438,8 +487,10 @@ date: 2026-11-27
 <a href="面条图"><b>面条图</b><span>Spaghetti Chart</span></a>
 <a href="备件损耗指数"><b>备件损耗指数</b><span>Spare Parts Wear Index</span></a>
 <a href="稳定化平台"><b>稳定化平台</b><span>Stabilization Platform</span></a>
+<a href="标准工时"><b>标准工时</b><span>Standard Allowed Minutes</span></a>
 <a href="标准成本法"><b>标准成本法</b><span>Standard Costing</span></a>
 <a href="标准库存"><b>标准库存</b><span>Standard Inventory</span></a>
+<a href="标准收容数"><b>标准收容数</b><span>Standard Number of Package</span></a>
 <a href="标准作业稽核"><b>标准作业稽核</b><span>Standard Work Audit (JIB Audit)</span></a>
 <a href="标准作业"><b>标准作业</b><span>Standardized Work</span></a>
 <a href="从数据开始由判断结束"><b>从数据开始由判断结束</b><span>Start with Data, End with Judgment</span></a>
@@ -450,16 +501,22 @@ date: 2026-11-27
 <a href="停线"><b>停线</b><span>Stop-the-Line</span></a>
 <a href="战略一致性"><b>战略一致性</b><span>Strategic Alignment</span></a>
 <a href="战略展开A3"><b>战略展开A3</b><span>Strategic Deployment A3</span></a>
+<a href="战略金字塔"><b>战略金字塔</b><span>Strategic Pyramid</span></a>
+<a href="战略供应链三角"><b>战略供应链三角</b><span>Strategic Supply Chain Triangle</span></a>
 <a href="大采购与小采购"><b>大采购与小采购</b><span>Strategic vs Transactional Purchasing</span></a>
 <a href="实质性竞争"><b>实质性竞争</b><span>Substantive Competition</span></a>
 <a href="提案制度"><b>提案制度</b><span>Suggestion System</span></a>
 <a href="超市"><b>超市</b><span>Supermarket</span></a>
 <a href="供应商防火墙"><b>供应商防火墙</b><span>Supplier Firewall</span></a>
+<a href="外部订货看板"><b>外部订货看板</b><span>Supplier Kanban</span></a>
 <a href="供应商质量管理"><b>供应商质量管理</b><span>Supplier Quality Management</span></a>
 <a href="供应商分类"><b>供应商分类</b><span>Supplier Segmentation</span></a>
 <a href="供应链控制塔"><b>供应链控制塔</b><span>Supply Chain Control Tower</span></a>
 <a href="供应链效率边界"><b>供应链效率边界</b><span>Supply Chain Efficiency Frontier</span></a>
 <a href="供应链管理"><b>供应链管理</b><span>Supply Chain Management</span></a>
+<a href="SCOR模型"><b>SCOR模型</b><span>Supply Chain Operations Reference</span></a>
+<a href="供应链编排"><b>供应链编排</b><span>Supply Chain Orchestration</span></a>
+<a href="供应链韧性"><b>供应链韧性</b><span>Supply Chain Resilience</span></a>
 <a href="供应链响应周期"><b>供应链响应周期</b><span>Supply Chain Response Time</span></a>
 <a href="供应评审"><b>供应评审</b><span>Supply Review</span></a>
 <a href="供应安全库存"><b>供应安全库存</b><span>Supply Safety Stock</span></a>
@@ -475,12 +532,14 @@ date: 2026-11-27
 <a href="事找人"><b>事找人</b><span>Task-Finds-Person</span></a>
 <a href="团队领导"><b>团队领导</b><span>Team Leader</span></a>
 <a href="TeiM"><b>TeiM</b><span>TeiM Model</span></a>
+<a href="临时看板"><b>临时看板</b><span>Temporary Kanban</span></a>
 <a href="可持续十要件"><b>可持续十要件</b><span>Ten Points for Implementing and Sustaining the TWI Programs</span></a>
 <a href="九一法则（供应链数字化）"><b>九一法则（供应链数字化）</b><span>The 90-10 Rule (Supply Chain Digitalization)</span></a>
 <a href="标签周期"><b>标签周期</b><span>The Cycle</span></a>
 <a href="参与方程式"><b>参与方程式</b><span>The Toyota Engagement Equation</span></a>
 <a href="约束理论"><b>约束理论</b><span>Theory of Constraints (TOC)</span></a>
 <a href="因此测试"><b>因此测试</b><span>Therefore Test</span></a>
+<a href="第三方物流"><b>第三方物流</b><span>Third-Party Logistics</span></a>
 <a href="产品复杂度三层次"><b>产品复杂度三层次</b><span>Three Levels of Product Complexity</span></a>
 <a href="信任三层次"><b>信任三层次</b><span>Three Levels of Trust</span></a>
 <a href="计划的三道防线"><b>计划的三道防线</b><span>Three Lines of Defense in Planning</span></a>
@@ -493,10 +552,12 @@ date: 2026-11-27
 <a href="吞吐量"><b>吞吐量</b><span>Throughput</span></a>
 <a href="层级会议"><b>层级会议</b><span>Tiered Meetings</span></a>
 <a href="时间观测"><b>时间观测</b><span>Time Observation</span></a>
+<a href="全面流动管理"><b>全面流动管理</b><span>Total Flow Management, TFM</span></a>
 <a href="总品项达成"><b>总品项达成</b><span>Total Item Performance (TIP)</span></a>
 <a href="总产出达成"><b>总产出达成</b><span>Total Output Performance (TOP)</span></a>
 <a href="全面生产维护"><b>全面生产维护</b><span>Total Productive Maintenance (TPM)</span></a>
 <a href="丰田纲领"><b>丰田纲领</b><span>Toyoda Precepts</span></a>
+<a href="丰田看板循环"><b>丰田看板循环</b><span>Toyota Kanban Cycle (a-b-c)</span></a>
 <a href="丰田生产系统"><b>丰田生产系统</b><span>Toyota Production System (TPS)</span></a>
 <a href="权衡曲线"><b>权衡曲线</b><span>Trade-off Curves</span></a>
 <a href="权衡制"><b>权衡制</b><span>Trade-off Mode</span></a>
@@ -515,6 +576,7 @@ date: 2026-11-27
 <a href="周期上限与下限"><b>周期上限与下限</b><span>Upper/Lower Cycle Time Boundary (CT+/CT−)</span></a>
 <a href="可用知识"><b>可用知识</b><span>Useable Knowledge</span></a>
 <a href="惯常修补"><b>惯常修补</b><span>Usual Fixes</span></a>
+<a href="V形与A形供应链"><b>V形与A形供应链</b><span>V-shaped and A-shaped Supply Chain</span></a>
 <a href="假期悖论"><b>假期悖论</b><span>Vacation Paradox</span></a>
 <a href="价值"><b>价值</b><span>Value</span></a>
 <a href="价值流成本法"><b>价值流成本法</b><span>Value Stream Costing</span></a>
@@ -522,6 +584,9 @@ date: 2026-11-27
 <a href="价值流管理"><b>价值流管理</b><span>Value Stream Management</span></a>
 <a href="价值流图"><b>价值流图</b><span>Value Stream Mapping (VSM)</span></a>
 <a href="价值流经理"><b>价值流经理</b><span>Value-Stream Manager</span></a>
+<a href="供应商管理库存"><b>供应商管理库存</b><span>Vendor-Managed Inventory</span></a>
+<a href="虚拟精益企业"><b>虚拟精益企业</b><span>Virtual Lean Enterprise</span></a>
+<a href="虚拟打样"><b>虚拟打样</b><span>Virtual Sampling</span></a>
 <a href="可视化管理"><b>可视化管理</b><span>Visual Management</span></a>
 <a href="客户之声"><b>客户之声</b><span>Voice of the Customer</span></a>
 <a href="波动吸收派与波动管理派"><b>波动吸收派与波动管理派</b><span>Volatility-Absorption School vs Volatility-Management School</span></a>
@@ -533,6 +598,7 @@ date: 2026-11-27
 <a href="期望销售业绩法"><b>期望销售业绩法</b><span>Weighted Pipeline Forecast</span></a>
 <a href="产品轮轮时"><b>产品轮轮时</b><span>Wheel Time</span></a>
 <a href="赢单丢单复盘"><b>赢单丢单复盘</b><span>Win/Loss Review</span></a>
+<a href="领取看板"><b>领取看板</b><span>Withdrawal Kanban</span></a>
 <a href="作业"><b>作业</b><span>Work</span></a>
 <a href="工作分析"><b>工作分析</b><span>Work Analysis</span></a>
 <a href="WBS"><b>WBS</b><span>Work Breakdown Structure</span></a>

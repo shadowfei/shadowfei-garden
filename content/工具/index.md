@@ -1,7 +1,7 @@
 ---
 title: 精益工具库
 description: "正式七本拆书中提炼的精益工具总表，含作用、亮点、关联术语与来源书"
-date: 2026-11-27
+date: 2026-12-04
 ---
 
 <div class="asset-catalog-page tool-catalog-page">

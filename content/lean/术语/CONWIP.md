@@ -35,6 +35,6 @@ date: 2026-08-03
 
 《Factory Physics for Managers》　《Factory Physics》　《TB003生产运营管理融合》　《all-about-pull-production》
 
-> 🔒 本词条另有 2 篇课件、6 篇案例、1 篇其他（含客户现场实录与课件），为**费老师拆书会员**内容。
+> 🔒 本词条另有 2 篇课件、7 篇案例、1 篇其他（含客户现场实录与课件），为**费老师拆书会员**内容。
 
 > 出处：《All About Pull Production》（Christoph Roser, 2021）Ch6 · 中文释义由费老师重写

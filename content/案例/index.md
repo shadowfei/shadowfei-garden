@@ -1,14 +1,14 @@
 ---
 title: 精益案例库
 description: "正式七本拆书中提炼的管理案例总表，含背景、亮点、关联术语与来源书"
-date: 2026-11-27
+date: 2026-12-04
 ---
 
 <div class="asset-catalog-page case-catalog-page">
 <header class="catalog-hero">
 <p class="eyebrow">CASE LIBRARY · 从现场回看方法</p>
 <h1>精益案例库</h1>
-<p>把正式七本拆书里的 <b>106</b> 个案例放进一张总表。先看发生了什么、哪里值得借鉴，再沿术语和来源书继续追下去。</p>
+<p>把正式七本拆书里的 <b>111</b> 个案例放进一张总表。先看发生了什么、哪里值得借鉴，再沿术语和来源书继续追下去。</p>
 </header>
 <div class="catalog-table-wrap">
 <table class="asset-catalog">
@@ -651,6 +651,36 @@ date: 2026-11-27
 <td data-label="背景与亮点"><p class="catalog-intro"><span>背景</span>管理实践，来自第013本《增强精益》</p><p class="catalog-highlight"><span>亮点</span>一天培训用真实用例90分钟搭出基础应用；关键数字：40位、90分钟、1天</p></td>
 <td data-label="关联术语"><div class="catalog-chips"><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%95%B0%E5%AD%97%E7%B2%BE%E7%9B%8A"><code>TERM-000538</code><span>数字精益</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E8%AF%95%E7%82%B9%E7%82%BC%E7%8B%B1"><code>TERM-000540</code><span>试点炼狱</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%97%A0%E4%BB%A3%E7%A0%81"><code>TERM-000537</code><span>无代码</span></a></div></td>
 <td data-label="来源书"><div class="catalog-books"><span class="catalog-book"><code>第013本</code><span>增强精益</span></span></div></td>
+</tr>
+<tr>
+<td data-label="案例（编号 + 名称）"><div class="catalog-object"><code>CASE-000427</code><strong>丰田南非：质量圈跨过种族之墙，拿到出口许可</strong></div></td>
+<td data-label="背景与亮点"><p class="catalog-intro"><span>背景</span>管理实践，来自第005本《丰田式Dantotsu质量改善》</p><p class="catalog-highlight"><span>亮点</span>丰田南非先以可视化与晨会打基础收效有限，2000年改以自愿、有趣的质量圈重启，圈数从39增至130，2002年达成全球质量目标并获出口许可，生产率提升34%；关键数字：质量圈39→130个、约2,000人受训、生产率+34%、2002年获出口许可</p></td>
+<td data-label="关联术语"><div class="catalog-chips"><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E5%93%81%E7%AE%A1%E5%9C%88"><code>TERM-000073</code><span>品管圈</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%99%A8%E4%BC%9A"><code>TERM-000129</code><span>晨会</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%96%B9%E9%92%88%E7%AE%A1%E7%90%86"><code>TERM-000126</code><span>方针管理</span></a></div></td>
+<td data-label="来源书"><div class="catalog-books"><span class="catalog-book"><code>第005本</code><span>丰田式Dantotsu质量改善</span></span></div></td>
+</tr>
+<tr>
+<td data-label="案例（编号 + 名称）"><div class="catalog-object"><code>CASE-000428</code><strong>冰箱金属篮：一周改善数字惊人，却没有目的</strong></div></td>
+<td data-label="背景与亮点"><p class="catalog-intro"><span>背景</span>管理实践，来自第006本《丰田持续改善之道：战略与运营卓越的连接》</p><p class="catalog-highlight"><span>亮点</span>冰箱金属篮供应商一周改善周做出单元线，库存降54%、交期8天降到0.2天、劳动生产率升61%，但COO只要一次性降本，六个月计划几乎没落地还裁了人；关键数字：交期8天→0.2天、劳动生产率+61%、工序间库存-54%</p></td>
+<td data-label="关联术语"><div class="catalog-chips"><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E5%8D%95%E5%85%83%E7%94%9F%E4%BA%A7"><code>TERM-000063</code><span>单元生产</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E4%BB%B7%E5%80%BC%E6%B5%81%E5%9B%BE"><code>TERM-000044</code><span>价值流图</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%A0%87%E5%87%86%E4%BD%9C%E4%B8%9A"><code>TERM-000134</code><span>标准作业</span></a></div></td>
+<td data-label="来源书"><div class="catalog-books"><span class="catalog-book"><code>第006本</code><span>丰田持续改善之道：战略与运营卓越的连接</span></span></div></td>
+</tr>
+<tr>
+<td data-label="案例（编号 + 名称）"><div class="catalog-object"><code>CASE-000429</code><strong>扭力扳手问题：主管连说三次“不行”，逼出真因</strong></div></td>
+<td data-label="背景与亮点"><p class="catalog-intro"><span>背景</span>管理实践，来自第006本《丰田持续改善之道：战略与运营卓越的连接》</p><p class="catalog-highlight"><span>亮点</span>丰田巴西厂55台车因油门螺栓扭力不足待修，新经理先想买400美元自动扳手、再想买备用扳手，均被协调员否掉；追问五个为什么后找到培训与工具保养两个真因；关键数字：待修车55台、约40%员工不会判断扭力</p></td>
+<td data-label="关联术语"><div class="catalog-chips"><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/5%E4%B8%AA%E4%B8%BA%E4%BB%80%E4%B9%88"><code>TERM-000012</code><span>5个为什么</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%A0%87%E5%87%86%E4%BD%9C%E4%B8%9A"><code>TERM-000134</code><span>标准作业</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E5%85%A8%E9%9D%A2%E7%94%9F%E4%BA%A7%E7%BB%B4%E6%8A%A4"><code>TERM-000055</code><span>全面生产维护</span></a></div></td>
+<td data-label="来源书"><div class="catalog-books"><span class="catalog-book"><code>第006本</code><span>丰田持续改善之道：战略与运营卓越的连接</span></span></div></td>
+</tr>
+<tr>
+<td data-label="案例（编号 + 名称）"><div class="catalog-object"><code>CASE-000430</code><strong>Insurem：行动计划一条没做，直到有了结果看板和晨会</strong></div></td>
+<td data-label="背景与亮点"><p class="catalog-intro"><span>背景</span>管理实践，来自第006本《丰田持续改善之道：战略与运营卓越的连接》</p><p class="catalog-highlight"><span>亮点</span>保险公司做完价值流图和行动计划，30天回访一条未完成；加了手写结果看板仍没动，再加每日8点站会后，几个月内多数行动完成、四项目标全部达成；关键数字：30天回访0项完成、四项目标全部达成</p></td>
+<td data-label="关联术语"><div class="catalog-chips"><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E4%BB%B7%E5%80%BC%E6%B5%81%E5%9B%BE"><code>TERM-000044</code><span>价值流图</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%AE%A1%E7%90%86"><code>TERM-000070</code><span>可视化管理</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%99%A8%E4%BC%9A"><code>TERM-000129</code><span>晨会</span></a></div></td>
+<td data-label="来源书"><div class="catalog-books"><span class="catalog-book"><code>第006本</code><span>丰田持续改善之道：战略与运营卓越的连接</span></span></div></td>
+</tr>
+<tr>
+<td data-label="案例（编号 + 名称）"><div class="catalog-object"><code>CASE-000431</code><strong>T-City 养老院：数据没人管，就先把“谁负责这张图”定下来</strong></div></td>
+<td data-label="背景与亮点"><p class="catalog-intro"><span>背景</span>管理实践，来自第006本《丰田持续改善之道：战略与运营卓越的连接》</p><p class="catalog-highlight"><span>亮点</span>十几家长期照护院的入住流程改善，行动计划同样无人落实；建结果看板时发现多数数据无人收集，花数周指定每张图的责任人并加每日站会，交期缩短、释放床位能力；关键数字：约12家照护院、定性：交期缩短</p></td>
+<td data-label="关联术语"><div class="catalog-chips"><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E4%BB%B7%E5%80%BC%E6%B5%81%E5%9B%BE"><code>TERM-000044</code><span>价值流图</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E5%8F%AF%E8%A7%86%E5%8C%96%E7%AE%A1%E7%90%86"><code>TERM-000070</code><span>可视化管理</span></a><a class="term-chip" href="https://shadowfei.github.io/shadowfei-garden/lean/%E6%9C%AF%E8%AF%AD/%E6%99%A8%E4%BC%9A"><code>TERM-000129</code><span>晨会</span></a></div></td>
+<td data-label="来源书"><div class="catalog-books"><span class="catalog-book"><code>第006本</code><span>丰田持续改善之道：战略与运营卓越的连接</span></span></div></td>
 </tr>
 </tbody></table>
 </div>
